@@ -1,0 +1,1294 @@
+[
+  {
+    "id": "tf-0001",
+    "sku": "TF-0001",
+    "name": "ODYSSEY MANDARIN SKY",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 60000,
+    "inStock": true,
+    "image": "/productos/TF-0001.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111e22",
+      "mid": "#275968",
+      "glow": "#152328"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0002",
+    "sku": "TF-0002",
+    "name": "HAWAS FOR HIM",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 61000,
+    "inStock": true,
+    "image": "/productos/TF-0002.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#191122",
+      "mid": "#472768",
+      "glow": "#1f1528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0003",
+    "sku": "TF-0003",
+    "name": "CLUB DE NUIT SILLAGE",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 82000,
+    "inStock": false,
+    "image": "/productos/TF-0003.avif",
+    "badge": "Sin stock",
+    "colors": {
+      "dark": "#112214",
+      "mid": "#276835",
+      "glow": "#152819"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0004",
+    "sku": "TF-0004",
+    "name": "LIQUID BRUN",
+    "brand": "FRENCH AVENUE",
+    "family": "FRENCH AVENUE",
+    "category": "FRENCH AVENUE",
+    "price": 91000,
+    "inStock": true,
+    "image": "/productos/TF-0004.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#191122",
+      "mid": "#462768",
+      "glow": "#1e1528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0005",
+    "sku": "TF-0005",
+    "name": "WORLD CUP VIP",
+    "brand": "ZAKAT",
+    "family": "ZAKAT",
+    "category": "ZAKAT",
+    "price": 106000,
+    "inStock": false,
+    "image": "/productos/TF-0005.avif",
+    "badge": "Sin stock",
+    "colors": {
+      "dark": "#112222",
+      "mid": "#276868",
+      "glow": "#152828"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0006",
+    "sku": "TF-0006",
+    "name": "KHAMRAH",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 73000,
+    "inStock": true,
+    "image": "/productos/TF-0006.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#112222",
+      "mid": "#276865",
+      "glow": "#152827"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0007",
+    "sku": "TF-0007",
+    "name": "HIS CONFESSION",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 88000,
+    "inStock": true,
+    "image": "/productos/TF-0007.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221e11",
+      "mid": "#685627",
+      "glow": "#282315"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0008",
+    "sku": "TF-0008",
+    "name": "ASAD BOURBON",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 84000,
+    "inStock": true,
+    "image": "/productos/TF-0008.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221d11",
+      "mid": "#685527",
+      "glow": "#282315"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0009",
+    "sku": "TF-0009",
+    "name": "BADEE AL OUD HONOR AND GLORY",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 56000,
+    "inStock": true,
+    "image": "/productos/TF-0009.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#112217",
+      "mid": "#27683d",
+      "glow": "#15281c"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0010",
+    "sku": "TF-0010",
+    "name": "AMBER OUD GOLD EDITION",
+    "brand": "AL HARAMAIN",
+    "family": "AL HARAMAIN",
+    "category": "AL HARAMAIN",
+    "price": 118000,
+    "inStock": true,
+    "image": "/productos/TF-0010.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#11221c",
+      "mid": "#276852",
+      "glow": "#152822"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0011",
+    "sku": "TF-0011",
+    "name": "QAED AL FURSAN",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 52000,
+    "inStock": true,
+    "image": "/productos/TF-0011.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#222211",
+      "mid": "#646827",
+      "glow": "#272815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0012",
+    "sku": "TF-0012",
+    "name": "CLUB DE NUIT INTENSE MAN",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 76000,
+    "inStock": true,
+    "image": "/productos/TF-0012.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#1c2211",
+      "mid": "#4f6827",
+      "glow": "#212815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0013",
+    "sku": "TF-0013",
+    "name": "HAYAATI",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 56000,
+    "inStock": true,
+    "image": "/productos/TF-0013.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#192211",
+      "mid": "#466827",
+      "glow": "#1e2815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0014",
+    "sku": "TF-0014",
+    "name": "YARA",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 71000,
+    "inStock": true,
+    "image": "/productos/TF-0014.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111f22",
+      "mid": "#275a68",
+      "glow": "#152428"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0015",
+    "sku": "TF-0015",
+    "name": "YARA CANDY",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 71000,
+    "inStock": true,
+    "image": "/productos/TF-0015.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#191122",
+      "mid": "#452768",
+      "glow": "#1e1528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0016",
+    "sku": "TF-0016",
+    "name": "YARA MOI",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 58000,
+    "inStock": true,
+    "image": "/productos/TF-0016.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221115",
+      "mid": "#682736",
+      "glow": "#28151a"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0017",
+    "sku": "TF-0017",
+    "name": "YARA TOUS",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 54000,
+    "inStock": true,
+    "image": "/productos/TF-0017.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#222111",
+      "mid": "#686227",
+      "glow": "#282615"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0018",
+    "sku": "TF-0018",
+    "name": "YARA ELIXIR",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 67000,
+    "inStock": true,
+    "image": "/productos/TF-0018.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221711",
+      "mid": "#683d27",
+      "glow": "#281c15"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0019",
+    "sku": "TF-0019",
+    "name": "FAKHAR BLACK",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 64000,
+    "inStock": true,
+    "image": "/productos/TF-0019.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111c22",
+      "mid": "#274f68",
+      "glow": "#152128"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0020",
+    "sku": "TF-0020",
+    "name": "THE KINGDOM FOR MEN",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 68000,
+    "inStock": true,
+    "image": "/productos/TF-0020.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111c22",
+      "mid": "#275168",
+      "glow": "#152128"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0021",
+    "sku": "TF-0021",
+    "name": "9PM",
+    "brand": "AFNAN",
+    "family": "AFNAN",
+    "category": "AFNAN",
+    "price": 69000,
+    "inStock": true,
+    "image": "/productos/TF-0021.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#11221a",
+      "mid": "#276847",
+      "glow": "#15281f"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0022",
+    "sku": "TF-0022",
+    "name": "ATLAS",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 75000,
+    "inStock": true,
+    "image": "/productos/TF-0022.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111a22",
+      "mid": "#274b68",
+      "glow": "#152028"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0023",
+    "sku": "TF-0023",
+    "name": "BADEE AL OUD OUD FOR GLORY",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 58000,
+    "inStock": true,
+    "image": "/productos/TF-0023.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#161122",
+      "mid": "#392768",
+      "glow": "#1b1528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0024",
+    "sku": "TF-0024",
+    "name": "SUPREMACY PURPLE",
+    "brand": "AFNAN",
+    "family": "AFNAN",
+    "category": "AFNAN",
+    "price": 72000,
+    "inStock": false,
+    "image": "/productos/TF-0024.avif",
+    "badge": "Sin stock",
+    "colors": {
+      "dark": "#222211",
+      "mid": "#686427",
+      "glow": "#282715"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0025",
+    "sku": "TF-0025",
+    "name": "ANGHAM",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 72000,
+    "inStock": true,
+    "image": "/productos/TF-0025.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#1d1122",
+      "mid": "#532768",
+      "glow": "#221528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0026",
+    "sku": "TF-0026",
+    "name": "ASAD",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 64000,
+    "inStock": true,
+    "image": "/productos/TF-0026.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221119",
+      "mid": "#682746",
+      "glow": "#28151e"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0027",
+    "sku": "TF-0027",
+    "name": "BADEE AL OUD AMETHYST",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 53000,
+    "inStock": true,
+    "image": "/productos/TF-0027.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#11221e",
+      "mid": "#276856",
+      "glow": "#152823"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0028",
+    "sku": "TF-0028",
+    "name": "DYNASTY",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 61000,
+    "inStock": true,
+    "image": "/productos/TF-0028.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111c22",
+      "mid": "#275168",
+      "glow": "#152128"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0029",
+    "sku": "TF-0029",
+    "name": "JASOOR",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 58000,
+    "inStock": true,
+    "image": "/productos/TF-0029.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#11221e",
+      "mid": "#276857",
+      "glow": "#152823"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0030",
+    "sku": "TF-0030",
+    "name": "TERIAQ INTENSE",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 72000,
+    "inStock": true,
+    "image": "/productos/TF-0030.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221a11",
+      "mid": "#684b27",
+      "glow": "#282015"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0031",
+    "sku": "TF-0031",
+    "name": "HAWAS ICE",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 76000,
+    "inStock": true,
+    "image": "/productos/TF-0031.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#22111e",
+      "mid": "#682759",
+      "glow": "#281523"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0032",
+    "sku": "TF-0032",
+    "name": "NITRO RED",
+    "brand": "DUMONT",
+    "family": "DUMONT",
+    "category": "DUMONT",
+    "price": 79000,
+    "inStock": true,
+    "image": "/productos/TF-0032.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#11221f",
+      "mid": "#27685b",
+      "glow": "#152824"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0033",
+    "sku": "TF-0033",
+    "name": "SCEPTRE MALACHITE",
+    "brand": "MAISON ALHAMBRA",
+    "family": "MAISON ALHAMBRA",
+    "category": "MAISON ALHAMBRA",
+    "price": 56000,
+    "inStock": true,
+    "image": "/productos/TF-0033.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#1e2211",
+      "mid": "#596827",
+      "glow": "#232815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0034",
+    "sku": "TF-0034",
+    "name": "STALLION 53",
+    "brand": "EMPER",
+    "family": "EMPER",
+    "category": "EMPER",
+    "price": 53000,
+    "inStock": true,
+    "image": "/productos/TF-0034.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#22111c",
+      "mid": "#68274f",
+      "glow": "#281521"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0035",
+    "sku": "TF-0035",
+    "name": "HAWAS MALIBU",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 71000,
+    "inStock": true,
+    "image": "/productos/TF-0035.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#11221a",
+      "mid": "#27684b",
+      "glow": "#152820"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0036",
+    "sku": "TF-0036",
+    "name": "MAYAR CHERRY INTENSE",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 54000,
+    "inStock": true,
+    "image": "/productos/TF-0036.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#1d1122",
+      "mid": "#552768",
+      "glow": "#231528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0037",
+    "sku": "TF-0037",
+    "name": "MOMENTO",
+    "brand": "RIIFFS",
+    "family": "RIIFFS",
+    "category": "RIIFFS",
+    "price": 80000,
+    "inStock": true,
+    "image": "/productos/TF-0037.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#112022",
+      "mid": "#275f68",
+      "glow": "#152528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0038",
+    "sku": "TF-0038",
+    "name": "CLUB DE NUIT MALEKA",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 80000,
+    "inStock": true,
+    "image": "/productos/TF-0038.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#172211",
+      "mid": "#3e6827",
+      "glow": "#1c2815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0039",
+    "sku": "TF-0039",
+    "name": "CLUB DE NUIT UNTOLD",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 86000,
+    "inStock": true,
+    "image": "/productos/TF-0039.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221117",
+      "mid": "#68273f",
+      "glow": "#28151c"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0040",
+    "sku": "TF-0040",
+    "name": "BEACH PARTY",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 69000,
+    "inStock": true,
+    "image": "/productos/TF-0040.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#222211",
+      "mid": "#686627",
+      "glow": "#282715"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0041",
+    "sku": "TF-0041",
+    "name": "BADEE AL OUD SUBLIME",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 68000,
+    "inStock": true,
+    "image": "/productos/TF-0041.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111822",
+      "mid": "#274268",
+      "glow": "#151d28"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0042",
+    "sku": "TF-0042",
+    "name": "ECLAIRE",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 54000,
+    "inStock": true,
+    "image": "/productos/TF-0042.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#1c1122",
+      "mid": "#4f2768",
+      "glow": "#211528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0043",
+    "sku": "TF-0043",
+    "name": "ANGHAM SECOND SONG",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 62000,
+    "inStock": true,
+    "image": "/productos/TF-0043.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#112022",
+      "mid": "#275f68",
+      "glow": "#152528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0044",
+    "sku": "TF-0044",
+    "name": "HAWAS VERDE",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 88000,
+    "inStock": true,
+    "image": "/productos/TF-0044.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#1d2211",
+      "mid": "#546827",
+      "glow": "#222815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0045",
+    "sku": "TF-0045",
+    "name": "JEAN LOWE IMMORTAL",
+    "brand": "MAISON ALHAMBRA",
+    "family": "MAISON ALHAMBRA",
+    "category": "MAISON ALHAMBRA",
+    "price": 56000,
+    "inStock": true,
+    "image": "/productos/TF-0045.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111e22",
+      "mid": "#275768",
+      "glow": "#152328"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0046",
+    "sku": "TF-0046",
+    "name": "CLUB DE NUIT ICONIC",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 88000,
+    "inStock": true,
+    "image": "/productos/TF-0046.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#112122",
+      "mid": "#276168",
+      "glow": "#152628"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0047",
+    "sku": "TF-0047",
+    "name": "9AM DIVE",
+    "brand": "AFNAN",
+    "family": "AFNAN",
+    "category": "AFNAN",
+    "price": 76000,
+    "inStock": true,
+    "image": "/productos/TF-0047.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#152211",
+      "mid": "#376827",
+      "glow": "#1a2815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0048",
+    "sku": "TF-0048",
+    "name": "HAWAS TROPICAL",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 69000,
+    "inStock": true,
+    "image": "/productos/TF-0048.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111c22",
+      "mid": "#275068",
+      "glow": "#152128"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0049",
+    "sku": "TF-0049",
+    "name": "CLUB DE NUIT URBAN ELIXIR",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 83000,
+    "inStock": true,
+    "image": "/productos/TF-0049.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#1f1122",
+      "mid": "#5d2768",
+      "glow": "#251528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0050",
+    "sku": "TF-0050",
+    "name": "ODYSSEY GO MANGO",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 50000,
+    "inStock": true,
+    "image": "/productos/TF-0050.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221911",
+      "mid": "#684527",
+      "glow": "#281e15"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0051",
+    "sku": "TF-0051",
+    "name": "ODYSSEY SPECTRA",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 54000,
+    "inStock": true,
+    "image": "/productos/TF-0051.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#22111d",
+      "mid": "#682754",
+      "glow": "#281522"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0052",
+    "sku": "TF-0052",
+    "name": "JEAN LOWE VIBE",
+    "brand": "MAISON ALHAMBRA",
+    "family": "MAISON ALHAMBRA",
+    "category": "MAISON ALHAMBRA",
+    "price": 58000,
+    "inStock": true,
+    "image": "/productos/TF-0052.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111e22",
+      "mid": "#275768",
+      "glow": "#152328"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0053",
+    "sku": "TF-0053",
+    "name": "MAYAR",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 54000,
+    "inStock": true,
+    "image": "/productos/TF-0053.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#222211",
+      "mid": "#666827",
+      "glow": "#272815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0054",
+    "sku": "TF-0054",
+    "name": "9PM NIGHT OUT",
+    "brand": "AFNAN",
+    "family": "AFNAN",
+    "category": "AFNAN",
+    "price": 113000,
+    "inStock": true,
+    "image": "/productos/TF-0054.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#121122",
+      "mid": "#2c2768",
+      "glow": "#171528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0055",
+    "sku": "TF-0055",
+    "name": "ODYSSEY MEGA MAN",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 62000,
+    "inStock": true,
+    "image": "/productos/TF-0055.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#181122",
+      "mid": "#432768",
+      "glow": "#1d1528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0056",
+    "sku": "TF-0056",
+    "name": "SALVO",
+    "brand": "MAISON ALHAMBRA",
+    "family": "MAISON ALHAMBRA",
+    "category": "MAISON ALHAMBRA",
+    "price": 65000,
+    "inStock": true,
+    "image": "/productos/TF-0056.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111522",
+      "mid": "#273668",
+      "glow": "#151a28"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0057",
+    "sku": "TF-0057",
+    "name": "CLUB DE NUIT PRECIEUX",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 129000,
+    "inStock": true,
+    "image": "/productos/TF-0057.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#222211",
+      "mid": "#686827",
+      "glow": "#282815"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0058",
+    "sku": "TF-0058",
+    "name": "ISHQ AL SHUYUKH SILVER",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 58000,
+    "inStock": true,
+    "image": "/productos/TF-0058.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#201122",
+      "mid": "#5f2768",
+      "glow": "#251528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0059",
+    "sku": "TF-0059",
+    "name": "AQUATICA",
+    "brand": "RAYHAAN",
+    "family": "RAYHAAN",
+    "category": "RAYHAAN",
+    "price": 61000,
+    "inStock": true,
+    "image": "/productos/TF-0059.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#111922",
+      "mid": "#274468",
+      "glow": "#151e28"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0060",
+    "sku": "TF-0060",
+    "name": "FAKHAR PLATIN",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 57000,
+    "inStock": false,
+    "image": "/productos/TF-0060.avif",
+    "badge": "Sin stock",
+    "colors": {
+      "dark": "#221411",
+      "mid": "#683327",
+      "glow": "#281915"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0061",
+    "sku": "TF-0061",
+    "name": "MUSAMAN BLACK INTENSE",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 88000,
+    "inStock": false,
+    "image": "/productos/TF-0061.avif",
+    "badge": "Sin stock",
+    "colors": {
+      "dark": "#222211",
+      "mid": "#686427",
+      "glow": "#282715"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0062",
+    "sku": "TF-0062",
+    "name": "HAWAS CHROME",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 86000,
+    "inStock": false,
+    "image": "/productos/TF-0062.avif",
+    "badge": "Sin stock",
+    "colors": {
+      "dark": "#111922",
+      "mid": "#274468",
+      "glow": "#151e28"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0063",
+    "sku": "TF-0063",
+    "name": "ODYSSEY MANDARIN SKY ELIXIR",
+    "brand": "ARMAF",
+    "family": "ARMAF",
+    "category": "ARMAF",
+    "price": 86000,
+    "inStock": false,
+    "image": "/productos/TF-0063.avif",
+    "badge": "Sin stock",
+    "colors": {
+      "dark": "#222211",
+      "mid": "#686527",
+      "glow": "#282715"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0064",
+    "sku": "TF-0064",
+    "name": "TROPICAL VIBE",
+    "brand": "RAYHAAN",
+    "family": "RAYHAAN",
+    "category": "RAYHAAN",
+    "price": 58000,
+    "inStock": true,
+    "image": "/productos/TF-0064.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#112212",
+      "mid": "#27682c",
+      "glow": "#152817"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0065",
+    "sku": "TF-0065",
+    "name": "HAWAS KOBRA",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 75000,
+    "inStock": true,
+    "image": "/productos/TF-0065.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#161122",
+      "mid": "#3c2768",
+      "glow": "#1b1528"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0066",
+    "sku": "TF-0066",
+    "name": "ROME EXTRADOSE",
+    "brand": "BHARARA",
+    "family": "BHARARA",
+    "category": "BHARARA",
+    "price": 80000,
+    "inStock": true,
+    "image": "/productos/TF-0066.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#22111d",
+      "mid": "#682754",
+      "glow": "#281522"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0067",
+    "sku": "TF-0067",
+    "name": "HAWAS BLACK",
+    "brand": "RASASI",
+    "family": "RASASI",
+    "category": "RASASI",
+    "price": 84000,
+    "inStock": true,
+    "image": "/productos/TF-0067.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221911",
+      "mid": "#684427",
+      "glow": "#281e15"
+    },
+    "description": "",
+    "notes": null
+  },
+  {
+    "id": "tf-0068",
+    "sku": "TF-0068",
+    "name": "HAYAATI AL MALEKY",
+    "brand": "LATTAFA",
+    "family": "LATTAFA",
+    "category": "LATTAFA",
+    "price": 53000,
+    "inStock": true,
+    "image": "/productos/TF-0068.avif",
+    "badge": "",
+    "colors": {
+      "dark": "#221e11",
+      "mid": "#685627",
+      "glow": "#282315"
+    },
+    "description": "",
+    "notes": null
+  }
+]

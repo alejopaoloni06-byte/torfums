@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vite/
+*.local
+.DS_Store
+
+# Videos generados (no son parte del sitio)
+TORFUMS_Promo_Vertical.mp4
+TORFUMS_Promo_Vertical_Con_Musica.mp4
+TORFUMS_Videos_Unidos_1.5x.mp4
