@@ -41,7 +41,7 @@ export default function ProductModal({ product, onClose }) {
           <p className="eyebrow">{product.brand} · {product.sku}</p>
           <h3 id="modal-title">{product.name}</h3>
           <p className="modal-description">{product.description || 'Consultá disponibilidad, notas y condiciones de envío por WhatsApp.'}</p>
-          {product.notes && (
+          {product.notes && (product.notes.top || product.notes.heart || product.notes.base) && (
             <div className="notes-block">
               <div><span>Salida</span><p>{product.notes.top}</p></div>
               <div><span>Corazón</span><p>{product.notes.heart}</p></div>

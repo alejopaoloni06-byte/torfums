@@ -1,3 +1,7 @@
+site_url: https://torfumsweb.netlify.app
+display_url: https://torfumsweb.netlify.app
+locale: es
+
 backend:
   name: git-gateway
   branch: main
@@ -8,64 +12,89 @@ public_folder: /productos
 collections:
   - name: "productos"
     label: "Perfumes"
-    file: "src/data/products.json"
-    format: json
-    fields:
-      - label: "Productos"
-        name: "products"
-        widget: list
-        summary: "{{fields.name}} · {{fields.brand}}"
+    files:
+      - name: "catalogo"
+        label: "Catálogo de perfumes"
+        file: "src/data/products.json"
+        format: json
         fields:
-          - label: "ID"
-            name: "id"
-            widget: string
-            hint: "No modificar. Ejemplo: tf-0001"
-          - label: "SKU"
-            name: "sku"
-            widget: string
-            hint: "Ejemplo: TF-0001"
-          - label: "Nombre"
-            name: "name"
-            widget: string
-          - label: "Marca"
-            name: "brand"
-            widget: string
-          - label: "Categoría"
-            name: "category"
-            widget: string
-            hint: "Se usa para los filtros del catálogo"
-          - label: "Precio"
-            name: "price"
-            widget: number
-            value_type: int
-            min: 0
-          - label: "En stock"
-            name: "inStock"
-            widget: boolean
-            default: true
-          - label: "Imagen"
-            name: "image"
-            widget: image
-            required: false
-          - label: "Etiqueta"
-            name: "badge"
-            widget: string
-            required: false
-            hint: "Opcional. Ejemplo: Nuevo"
-          - label: "Colores"
-            name: "colors"
-            widget: object
+          - label: "Productos"
+            name: "products"
+            widget: list
+            summary: "{{fields.name}} · {{fields.brand}}"
             fields:
-              - label: "Oscuro"
-                name: "dark"
+              - label: "ID"
+                name: "id"
                 widget: string
-              - label: "Medio"
-                name: "mid"
+                hint: "No modificar. Ejemplo: tf-0001"
+              - label: "SKU"
+                name: "sku"
                 widget: string
-              - label: "Brillo"
-                name: "glow"
+                hint: "Ejemplo: TF-0001"
+              - label: "Nombre"
+                name: "name"
                 widget: string
-          - label: "Descripción"
-            name: "description"
-            widget: text
-            required: false
+              - label: "Marca"
+                name: "brand"
+                widget: string
+              - label: "Familia"
+                name: "family"
+                widget: string
+                hint: "Se muestra en el carrito"
+              - label: "Categoría"
+                name: "category"
+                widget: string
+                hint: "Se usa para los filtros del catálogo"
+              - label: "Precio"
+                name: "price"
+                widget: number
+                value_type: int
+                min: 0
+              - label: "En stock"
+                name: "inStock"
+                widget: boolean
+                default: true
+              - label: "Imagen"
+                name: "image"
+                widget: image
+                required: false
+              - label: "Etiqueta"
+                name: "badge"
+                widget: string
+                required: false
+                hint: "Opcional. Ejemplo: Nuevo"
+              - label: "Colores"
+                name: "colors"
+                widget: object
+                fields:
+                  - label: "Oscuro"
+                    name: "dark"
+                    widget: string
+                  - label: "Medio"
+                    name: "mid"
+                    widget: string
+                  - label: "Brillo"
+                    name: "glow"
+                    widget: string
+              - label: "Descripción"
+                name: "description"
+                widget: text
+                required: false
+              - label: "Notas olfativas"
+                name: "notes"
+                widget: object
+                required: false
+                hint: "Opcional. Completá solo si querés mostrar las notas en el detalle."
+                fields:
+                  - label: "Salida"
+                    name: "top"
+                    widget: string
+                    required: false
+                  - label: "Corazón"
+                    name: "heart"
+                    widget: string
+                    required: false
+                  - label: "Fondo"
+                    name: "base"
+                    widget: string
+                    required: false
