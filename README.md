@@ -69,7 +69,7 @@ Como el Excel no trae descripción, familia olfativa ni notas:
 - Los colores de la ilustración se generan de forma determinística desde el código.
 - Los productos con `STOCK = NO` muestran **Sin stock** y no se pueden agregar al carrito.
 
-Formato de cada objeto en `src/data/products.js`:
+Formato de cada objeto en `src/data/products.json`:
 
 ```js
 {
@@ -105,21 +105,23 @@ El carrito se guarda en `localStorage`. **Finalizar por WhatsApp** abre
 `wa.me/5493472469321` con productos, cantidades, total, nombre y zona de
 entrega prellenados. No hay pagos en línea ni backend.
 
-## Publicación en Netlify y edición con panel admin
+## Publicación y edición del catálogo
 
-El catálogo se edita desde **Decap CMS** en `/admin/` y Netlify publica los
-cambios automáticamente.
+Sitio público: **https://torfumsweb.netlify.app** (conectado a GitHub; Netlify
+republica solo cuando hay un cambio en `main`).
 
-1. Creá un repositorio en GitHub con la rama `main` y subí el contenido de
-   `TORFUMS-GitHub.zip`.
-2. En Netlify: **Add new site → Import an existing project → GitHub** y elegí
-   el repositorio. `netlify.toml` ya trae el comando de build y la carpeta
-   `dist`.
-3. En Netlify, entrá a **Identity** y activalo. Después, en
-   **Configuration & usage → Git Gateway**, activá Git Gateway.
-4. En **Identity → Invite users**, invitá tu email y confirmá la invitación.
-5. Abrí `https://TU-SITIO.netlify.app/admin/`, iniciá sesión y entrá a
-   **Perfumes** para editar nombre, marca, precio, stock e imágenes.
+Para editar el catálogo, abrí este link estando logueado en GitHub:
 
-Cada guardado crea un commit en GitHub y Netlify vuelve a publicar el sitio.
-Las imágenes que subas desde el panel se guardan en `public/productos/`.
+**https://github.com/alejopaoloni06-byte/torfums/edit/main/src/data/products.json**
+
+1. Buscá el producto (por `sku` o `name`).
+2. Cambiá los valores que quieras: `name`, `brand`, `category`, `price`,
+   `inStock` (`true`/`false`) o `image`.
+3. Nosotros usamos `true` para "Con stock" y `false` para "Sin stock".
+4. Tocá **Commit changes** (directo a `main`).
+5. En 1 o 2 minutos Netlify publica la versión nueva. No hace falta tocar
+   nada más ni depender de la PC donde está el proyecto.
+
+Si querés cambiar una foto, subila a `public/productos/` en el repo con el mismo
+nombre (`TF-0001.avif`, etc.) y dejá el campo `image` como
+`/productos/TF-0001.avif`.
