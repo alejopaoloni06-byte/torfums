@@ -125,3 +125,7 @@ Para editar el catálogo, abrí este link estando logueado en GitHub:
 Si querés cambiar una foto, subila a `public/productos/` en el repo con el mismo
 nombre (`TF-0001.avif`, etc.) y dejá el campo `image` como
 `/productos/TF-0001.avif`.
+
+También podés editar los archivos en `C:\Users\alejo\App\torfums` y hacer doble
+clic en `C:\Users\alejo\App\deploy\publicar-torfums.cmd`: eso sincroniza,
+hace commit y push con el Git ya logueado, y Netlify publica solo.
