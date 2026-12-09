@@ -15,7 +15,7 @@ export default function ProductCard({ product, onOpen, index }) {
         {product.badge && <span className="product-badge">{product.badge}</span>}
       </button>
       <div className="product-info">
-        <p className="product-family">{product.brand} · {product.sku}</p>
+        <p className="product-family">{product.brand} · {product.gender || 'Perfume'} · {product.sku}</p>
         <h3>{product.name}</h3>
         <p className="product-desc">{product.description || 'Consultá disponibilidad y detalles por WhatsApp.'}</p>
         <div className="product-bottom">

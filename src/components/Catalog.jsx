@@ -4,16 +4,30 @@ import { openWhatsApp } from '../utils/whatsapp'
 import ProductCard from './ProductCard'
 import ProductModal from './ProductModal'
 
-const categories = ['Todos', ...new Set(products.map((product) => product.category))]
+const genders = ['Todos', 'Hombre', 'Mujer']
 
 export default function Catalog() {
-  const [filter, setFilter] = useState('Todos')
+  const [gender, setGender] = useState('Todos')
+  const [brand, setBrand] = useState('Todos')
   const [selected, setSelected] = useState(null)
 
-  const visible = useMemo(
-    () => filter === 'Todos' ? products : products.filter((product) => product.category === filter),
-    [filter],
-  )
+  const brands = useMemo(() => {
+    const pool = gender === 'Todos' ? products : products.filter((product) => product.gender === gender)
+    return ['Todos', ...new Set(pool.map((product) => product.category))]
+  }, [gender])
+
+  function handleGender(next) {
+    setGender(next)
+    setBrand('Todos')
+  }
+
+  const visible = useMemo(() => {
+    return products.filter((product) => {
+      const matchGender = gender === 'Todos' || product.gender === gender
+      const matchBrand = brand === 'Todos' || product.category === brand
+      return matchGender && matchBrand
+    })
+  }, [gender, brand])
 
   return (
     <section className="section catalog" id="catalogo">
@@ -32,19 +46,33 @@ export default function Catalog() {
             <div className="section-heading" data-reveal>
               <p className="eyebrow">La colección</p>
               <h2>Todas las <span className="gold">fragancias</span></h2>
-              <p>Filtrá por marca y encontrá tu próxima fragancia.</p>
+              <p>Filtrá por género y marca para encontrar tu próxima fragancia.</p>
+            </div>
+
+            <div className="filters filters-gender" role="group" aria-label="Filtrar por género">
+              {genders.map((option) => (
+                <button
+                  key={option}
+                  type="button"
+                  className={`filter-chip${gender === option ? ' is-active' : ''}`}
+                  aria-pressed={gender === option}
+                  onClick={() => handleGender(option)}
+                >
+                  {option}
+                </button>
+              ))}
             </div>
 
             <div className="filters" role="group" aria-label="Filtrar por marca">
-              {categories.map((category) => (
+              {brands.map((option) => (
                 <button
-                  key={category}
+                  key={option}
                   type="button"
-                  className={`filter-chip${filter === category ? ' is-active' : ''}`}
-                  aria-pressed={filter === category}
-                  onClick={() => setFilter(category)}
+                  className={`filter-chip${brand === option ? ' is-active' : ''}`}
+                  aria-pressed={brand === option}
+                  onClick={() => setBrand(option)}
                 >
-                  {category}
+                  {option}
                 </button>
               ))}
             </div>

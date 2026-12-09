@@ -38,7 +38,7 @@ export default function ProductModal({ product, onClose }) {
             : <BottleArt product={product} />}
         </div>
         <div className="modal-content">
-          <p className="eyebrow">{product.brand} · {product.sku}</p>
+          <p className="eyebrow">{product.brand} · {product.gender || 'Perfume'} · {product.sku}</p>
           <h3 id="modal-title">{product.name}</h3>
           <p className="modal-description">{product.description || 'Consultá disponibilidad, notas y condiciones de envío por WhatsApp.'}</p>
           {product.notes && (product.notes.top || product.notes.heart || product.notes.base) && (

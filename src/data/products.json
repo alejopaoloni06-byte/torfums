@@ -17,7 +17,8 @@
         "glow": "#152328"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0002",
@@ -36,7 +37,8 @@
         "glow": "#1f1528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0003",
@@ -55,7 +57,8 @@
         "glow": "#152819"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0004",
@@ -74,7 +77,8 @@
         "glow": "#1e1528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0005",
@@ -93,7 +97,8 @@
         "glow": "#152828"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0006",
@@ -112,7 +117,8 @@
         "glow": "#152827"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0007",
@@ -131,7 +137,8 @@
         "glow": "#282315"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0008",
@@ -150,7 +157,8 @@
         "glow": "#282315"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0009",
@@ -169,7 +177,8 @@
         "glow": "#15281c"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0010",
@@ -188,7 +197,8 @@
         "glow": "#152822"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0011",
@@ -207,7 +217,8 @@
         "glow": "#272815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0012",
@@ -226,7 +237,8 @@
         "glow": "#212815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0013",
@@ -245,7 +257,8 @@
         "glow": "#1e2815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0014",
@@ -264,7 +277,8 @@
         "glow": "#152428"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0015",
@@ -283,7 +297,8 @@
         "glow": "#1e1528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0016",
@@ -302,7 +317,8 @@
         "glow": "#28151a"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0017",
@@ -321,7 +337,8 @@
         "glow": "#282615"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0018",
@@ -340,7 +357,8 @@
         "glow": "#281c15"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0019",
@@ -359,7 +377,8 @@
         "glow": "#152128"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0020",
@@ -378,7 +397,8 @@
         "glow": "#152128"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0021",
@@ -397,7 +417,8 @@
         "glow": "#15281f"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0022",
@@ -416,7 +437,8 @@
         "glow": "#152028"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0023",
@@ -435,7 +457,8 @@
         "glow": "#1b1528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0024",
@@ -454,7 +477,8 @@
         "glow": "#282715"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0025",
@@ -473,7 +497,8 @@
         "glow": "#221528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0026",
@@ -492,7 +517,8 @@
         "glow": "#28151e"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0027",
@@ -511,7 +537,8 @@
         "glow": "#152823"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0028",
@@ -530,7 +557,8 @@
         "glow": "#152128"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0029",
@@ -549,7 +577,8 @@
         "glow": "#152823"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0030",
@@ -568,7 +597,8 @@
         "glow": "#282015"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0031",
@@ -587,7 +617,8 @@
         "glow": "#281523"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0032",
@@ -606,7 +637,8 @@
         "glow": "#152824"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0033",
@@ -625,7 +657,8 @@
         "glow": "#232815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0034",
@@ -644,7 +677,8 @@
         "glow": "#281521"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0035",
@@ -663,7 +697,8 @@
         "glow": "#152820"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0036",
@@ -682,7 +717,8 @@
         "glow": "#231528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0037",
@@ -701,7 +737,8 @@
         "glow": "#152528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0038",
@@ -720,7 +757,8 @@
         "glow": "#1c2815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0039",
@@ -739,7 +777,8 @@
         "glow": "#28151c"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0040",
@@ -758,7 +797,8 @@
         "glow": "#282715"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0041",
@@ -777,7 +817,8 @@
         "glow": "#151d28"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0042",
@@ -796,7 +837,8 @@
         "glow": "#211528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0043",
@@ -815,7 +857,8 @@
         "glow": "#152528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0044",
@@ -834,7 +877,8 @@
         "glow": "#222815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0045",
@@ -853,7 +897,8 @@
         "glow": "#152328"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0046",
@@ -872,7 +917,8 @@
         "glow": "#152628"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0047",
@@ -891,7 +937,8 @@
         "glow": "#1a2815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0048",
@@ -910,7 +957,8 @@
         "glow": "#152128"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0049",
@@ -929,7 +977,8 @@
         "glow": "#251528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0050",
@@ -948,7 +997,8 @@
         "glow": "#281e15"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0051",
@@ -967,7 +1017,8 @@
         "glow": "#281522"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0052",
@@ -986,7 +1037,8 @@
         "glow": "#152328"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0053",
@@ -1005,7 +1057,8 @@
         "glow": "#272815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Mujer"
     },
     {
       "id": "tf-0054",
@@ -1024,7 +1077,8 @@
         "glow": "#171528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0055",
@@ -1043,7 +1097,8 @@
         "glow": "#1d1528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0056",
@@ -1062,7 +1117,8 @@
         "glow": "#151a28"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0057",
@@ -1081,7 +1137,8 @@
         "glow": "#282815"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0058",
@@ -1100,7 +1157,8 @@
         "glow": "#251528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0059",
@@ -1119,7 +1177,8 @@
         "glow": "#151e28"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0060",
@@ -1138,7 +1197,8 @@
         "glow": "#281915"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0061",
@@ -1157,7 +1217,8 @@
         "glow": "#282715"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0062",
@@ -1176,7 +1237,8 @@
         "glow": "#151e28"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0063",
@@ -1195,7 +1257,8 @@
         "glow": "#282715"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0064",
@@ -1214,7 +1277,8 @@
         "glow": "#152817"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0065",
@@ -1233,7 +1297,8 @@
         "glow": "#1b1528"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0066",
@@ -1252,7 +1317,8 @@
         "glow": "#281522"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0067",
@@ -1271,7 +1337,8 @@
         "glow": "#281e15"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     },
     {
       "id": "tf-0068",
@@ -1290,7 +1357,8 @@
         "glow": "#282315"
       },
       "description": "",
-      "notes": null
+      "notes": null,
+      "gender": "Hombre"
     }
   ]
 }
