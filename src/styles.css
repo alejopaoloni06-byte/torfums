@@ -352,9 +352,14 @@ body.header-hidden .scroll-carousel-sticky { top: 0; height: 100vh; }
 
 /* ------------------------- Catálogo ------------------------- */
 .catalog { background: var(--bg-soft); border-top: 1px solid rgba(255, 255, 255, .03); }
+.catalog .section-heading { margin-bottom: 28px; }
 .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 46px; }
-.filters-gender { margin-bottom: 14px; }
-.filters-gender .filter-chip { min-width: 110px; }
+.filters-gender { margin-bottom: 16px; }
+.filters-gender .filter-chip {
+  min-width: 140px;
+  padding: 13px 28px;
+  font-size: .72rem;
+}
 .filter-chip {
   padding: 9px 18px; border: 1px solid var(--line); border-radius: 40px;
   background: transparent; color: var(--muted); font-size: .78rem; font-weight: 600;
