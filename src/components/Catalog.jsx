@@ -4,15 +4,15 @@ import { openWhatsApp } from '../utils/whatsapp'
 import ProductCard from './ProductCard'
 import ProductModal from './ProductModal'
 
-const genders = ['Todos', 'Hombre', 'Mujer']
+const genders = ['Hombre', 'Mujer']
 
 export default function Catalog() {
-  const [gender, setGender] = useState('Todos')
+  const [gender, setGender] = useState('Hombre')
   const [brand, setBrand] = useState('Todos')
   const [selected, setSelected] = useState(null)
 
   const brands = useMemo(() => {
-    const pool = gender === 'Todos' ? products : products.filter((product) => product.gender === gender)
+    const pool = products.filter((product) => product.gender === gender)
     return ['Todos', ...new Set(pool.map((product) => product.category))]
   }, [gender])
 
@@ -23,7 +23,7 @@ export default function Catalog() {
 
   const visible = useMemo(() => {
     return products.filter((product) => {
-      const matchGender = gender === 'Todos' || product.gender === gender
+      const matchGender = product.gender === gender
       const matchBrand = brand === 'Todos' || product.category === brand
       return matchGender && matchBrand
     })
