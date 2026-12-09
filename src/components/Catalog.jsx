@@ -13,12 +13,16 @@ export default function Catalog() {
 
   const brands = useMemo(() => {
     const pool = products.filter((product) => product.gender === gender)
-    return ['Todos', ...new Set(pool.map((product) => product.category))]
+    return [...new Set(pool.map((product) => product.category))]
   }, [gender])
 
   function handleGender(next) {
     setGender(next)
     setBrand('Todos')
+  }
+
+  function handleBrand(next) {
+    setBrand((current) => (current === next ? 'Todos' : next))
   }
 
   const visible = useMemo(() => {
@@ -70,7 +74,7 @@ export default function Catalog() {
                   type="button"
                   className={`filter-chip${brand === option ? ' is-active' : ''}`}
                   aria-pressed={brand === option}
-                  onClick={() => setBrand(option)}
+                  onClick={() => handleBrand(option)}
                 >
                   {option}
                 </button>
