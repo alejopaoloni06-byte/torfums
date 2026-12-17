@@ -1359,6 +1359,186 @@
       "description": "",
       "notes": null,
       "gender": "Hombre"
+    },
+    {
+      "id": "tf-0069",
+      "sku": "TF-0069",
+      "name": "INFINITY",
+      "brand": "ARMAF",
+      "family": "ARMAF",
+      "category": "ARMAF",
+      "price": 105000,
+      "inStock": false,
+      "image": "/productos/TF-0069.avif",
+      "badge": "Sin stock",
+      "colors": {
+        "dark": "#1e1618",
+        "mid": "#8a6670",
+        "glow": "#34262a"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
+    },
+    {
+      "id": "tf-0070",
+      "sku": "TF-0070",
+      "name": "ATLANTIS",
+      "brand": "FRENCH AVENUE",
+      "family": "FRENCH AVENUE",
+      "category": "FRENCH AVENUE",
+      "price": 88000,
+      "inStock": true,
+      "image": "/productos/TF-0070.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#171927",
+        "mid": "#6c73b2",
+        "glow": "#292b43"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
+    },
+    {
+      "id": "tf-0071",
+      "sku": "TF-0071",
+      "name": "ITALIA",
+      "brand": "RAYHAAN",
+      "family": "RAYHAAN",
+      "category": "RAYHAAN",
+      "price": 123000,
+      "inStock": true,
+      "image": "/productos/TF-0071.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#28251f",
+        "mid": "#b9a98f",
+        "glow": "#464036"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
+    },
+    {
+      "id": "tf-0072",
+      "sku": "TF-0072",
+      "name": "VINTAGE RADIO",
+      "brand": "LATTAFA",
+      "family": "LATTAFA",
+      "category": "LATTAFA",
+      "price": 74000,
+      "inStock": true,
+      "image": "/productos/TF-0072.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#20140c",
+        "mid": "#955b3b",
+        "glow": "#382216"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
+    },
+    {
+      "id": "tf-0073",
+      "sku": "TF-0073",
+      "name": "YUM YUM",
+      "brand": "LATTAFA",
+      "family": "LATTAFA",
+      "category": "LATTAFA",
+      "price": 83000,
+      "inStock": true,
+      "image": "/productos/TF-0073.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#2b2229",
+        "mid": "#c69cbd",
+        "glow": "#4b3b47"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Mujer"
+    },
+    {
+      "id": "tf-0074",
+      "sku": "TF-0074",
+      "name": "ODYSSEY HOMME WHITE",
+      "brand": "ARMAF",
+      "family": "ARMAF",
+      "category": "ARMAF",
+      "price": 76000,
+      "inStock": true,
+      "image": "/productos/TF-0074.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#25201d",
+        "mid": "#ac9287",
+        "glow": "#413733"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
+    },
+    {
+      "id": "tf-0075",
+      "sku": "TF-0075",
+      "name": "KHAMRAH DUKHAN",
+      "brand": "LATTAFA",
+      "family": "LATTAFA",
+      "category": "LATTAFA",
+      "price": 57000,
+      "inStock": true,
+      "image": "/productos/TF-0075.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#2f2416",
+        "mid": "#d9a867",
+        "glow": "#523f27"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
+    },
+    {
+      "id": "tf-0076",
+      "sku": "TF-0076",
+      "name": "KHAMRAH QAHWA",
+      "brand": "LATTAFA",
+      "family": "LATTAFA",
+      "category": "LATTAFA",
+      "price": 57000,
+      "inStock": true,
+      "image": "/productos/TF-0076.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#2c220a",
+        "mid": "#c89c30",
+        "glow": "#4c3b12"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
+    },
+    {
+      "id": "tf-0077",
+      "sku": "TF-0077",
+      "name": "OBSIDIAN",
+      "brand": "RAYHAAN",
+      "family": "RAYHAAN",
+      "category": "RAYHAAN",
+      "price": 60000,
+      "inStock": true,
+      "image": "/productos/TF-0077.avif",
+      "badge": "",
+      "colors": {
+        "dark": "#171a20",
+        "mid": "#697585",
+        "glow": "#2d333d"
+      },
+      "description": "",
+      "notes": null,
+      "gender": "Hombre"
     }
   ]
 }
