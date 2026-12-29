@@ -1,12 +1,12 @@
 import { useEffect } from 'react'
 import { formatMoney } from '../utils/format'
-import { useCart } from '../context/CartContext'
+import { useCartActions, useCartState, useCustomer } from '../context/CartContext'
 import BottleArt from './BottleArt'
 
 export default function CartDrawer() {
-  const {
-    items, total, isOpen, closeDrawer, changeQuantity, remove, checkout, customer, setCustomer,
-  } = useCart()
+  const { items, total, isOpen } = useCartState()
+  const { closeDrawer, changeQuantity, remove, checkout } = useCartActions()
+  const { customer, setCustomer } = useCustomer()
 
   useEffect(() => {
     if (!isOpen) return undefined
@@ -52,7 +52,7 @@ export default function CartDrawer() {
               <div className="cart-item" key={product.id}>
                 <div className="cart-item-art">
                   {product.image
-                    ? <img src={product.image} alt={product.name} />
+                    ? <img src={product.image} alt={product.name} loading="lazy" decoding="async" />
                     : <BottleArt product={product} />}
                 </div>
                 <div>

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { memo, useCallback, useMemo, useState } from 'react'
 import { products } from '../data/products'
 import { openWhatsApp } from '../utils/whatsapp'
 import ProductCard from './ProductCard'
@@ -6,10 +6,13 @@ import ProductModal from './ProductModal'
 
 const genders = ['Hombre', 'Mujer']
 
-export default function Catalog() {
+function Catalog() {
   const [gender, setGender] = useState('Hombre')
   const [brand, setBrand] = useState('Todos')
   const [selected, setSelected] = useState(null)
+
+  const handleOpen = useCallback((product) => setSelected(product), [])
+  const handleClose = useCallback(() => setSelected(null), [])
 
   const brands = useMemo(() => {
     const pool = products.filter((product) => product.gender === gender)
@@ -83,13 +86,15 @@ export default function Catalog() {
 
             <div className="product-grid">
               {visible.map((product, index) => (
-                <ProductCard key={product.id} product={product} index={index} onOpen={setSelected} />
+                <ProductCard key={product.id} product={product} index={index} onOpen={handleOpen} />
               ))}
             </div>
           </>
         )}
       </div>
-      <ProductModal product={selected} onClose={() => setSelected(null)} />
+      <ProductModal product={selected} onClose={handleClose} />
     </section>
   )
 }
+
+export default memo(Catalog)

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { site } from '../data/site'
 import { products } from '../data/products'
-import { useCart } from '../context/CartContext'
+import { useCartActions, useCartState } from '../context/CartContext'
 
 const links = [
   { href: '#destacados', label: 'Destacados' },
@@ -13,35 +13,76 @@ const links = [
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
   const [hidden, setHidden] = useState(false)
+  const menuOpenRef = useRef(false)
   const lastY = useRef(0)
-  const { count, openDrawer } = useCart()
+  const anchorY = useRef(0)
+  const directionRef = useRef(0)
+  const hiddenRef = useRef(false)
+  menuOpenRef.current = menuOpen
+  const { count } = useCartState()
+  const { openDrawer } = useCartActions()
 
   useEffect(() => {
-    function onScroll() {
+    let rafId = 0
+
+    function apply() {
+      rafId = 0
       const y = window.scrollY
-      if (menuOpen) {
+      if (menuOpenRef.current) {
         lastY.current = y
+        anchorY.current = y
         return
       }
       const delta = y - lastY.current
-      if (y < 100 || delta < -4) setHidden(false)
-      else if (delta > 4) setHidden(true)
       lastY.current = y
-    }
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [menuOpen])
 
-  useEffect(() => {
-    document.body.classList.toggle('header-hidden', hidden)
-    return () => document.body.classList.remove('header-hidden')
-  }, [hidden])
+      if (y < 100) {
+        if (hiddenRef.current) { hiddenRef.current = false; setHidden(false) }
+        anchorY.current = y
+        directionRef.current = 0
+        return
+      }
+
+      // Histéresis: evita parpadeos del header en micro-movimientos de trackpad/táctil.
+      const dir = delta > 0.5 ? 1 : delta < -0.5 ? -1 : directionRef.current
+      if (dir !== directionRef.current) {
+        directionRef.current = dir
+        anchorY.current = y
+      }
+      if (dir === 1 && y - anchorY.current > 36 && !hiddenRef.current) {
+        hiddenRef.current = true
+        setHidden(true)
+      } else if (dir === -1 && anchorY.current - y > 16 && hiddenRef.current) {
+        hiddenRef.current = false
+        setHidden(false)
+        anchorY.current = y
+      }
+    }
+
+    function onScroll() {
+      if (!rafId) rafId = window.requestAnimationFrame(apply)
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId)
+      window.removeEventListener('scroll', onScroll)
+    }
+  }, [])
 
   return (
-    <header className="site-header" id="top">
+    <header className={`site-header${hidden ? ' is-hidden' : ''}`} id="top">
       <div className="container header-inner">
-        <a className="brand" href="#top" aria-label={`${site.brand}, inicio`}>
-          <img className="brand-logo" src="/logo.jpeg" alt={`Logo de ${site.brand}`} />
+        <a
+          className="brand"
+          href="#top"
+          aria-label={`${site.brand}, inicio`}
+          onClick={(event) => {
+            event.preventDefault()
+            window.scrollTo({ top: 0, behavior: 'smooth' })
+          }}
+        >
+          <img className="brand-logo" src="/logo-small.jpg" alt={`Logo de ${site.brand}`} width="96" height="96" />
           <span className="brand-text">
             <strong>{site.brand}</strong>
           </span>

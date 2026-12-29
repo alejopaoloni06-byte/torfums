@@ -1,47 +1,82 @@
-import { useEffect, useRef, useState } from 'react'
+import { memo, useEffect, useRef, useState } from 'react'
 import { featuredProducts } from '../data/products'
 import { formatMoney } from '../utils/format'
-import { useCart } from '../context/CartContext'
+import { useCartActions } from '../context/CartContext'
 import BottleArt from './BottleArt'
 
 const slides = featuredProducts
 const step = slides.length ? 360 / slides.length : 0
 const OFFSET = -90
 
-export default function ScrollCarousel() {
+function ScrollCarousel() {
   const sectionRef = useRef(null)
-  const [progress, setProgress] = useState(0)
-  const { add } = useCart()
+  const itemRefs = useRef([])
+  const lineRef = useRef(null)
+  const [index, setIndex] = useState(0)
+  const indexRef = useRef(0)
+  const { add } = useCartActions()
 
   useEffect(() => {
-    function onScroll() {
+    let rafId = 0
+
+    function apply() {
+      rafId = 0
       const el = sectionRef.current
       if (!el) return
+      const rect = el.getBoundingClientRect()
+      // Si el carrusel esta lejos de la pantalla no hace falta recalcular nada.
+      if (rect.bottom < -200 || rect.top > window.innerHeight + 200) return
+
       const range = el.offsetHeight - window.innerHeight
-      const passed = Math.min(Math.max(-el.getBoundingClientRect().top, 0), range)
-      setProgress(range > 0 ? passed / range : 0)
+      const passed = Math.min(Math.max(-rect.top, 0), Math.max(range, 0))
+      const progress = range > 0 ? passed / range : 0
+      const rotation = -progress * step * Math.max(slides.length - 1, 0)
+
+      for (let i = 0; i < slides.length; i += 1) {
+        const node = itemRefs.current[i]
+        if (!node) continue
+        const angle = OFFSET + i * step + rotation
+        node.style.transform = `rotate(${angle}deg) translateY(calc(-1 * var(--orbit-radius))) rotate(${-angle}deg)`
+      }
+
+      if (lineRef.current) {
+        lineRef.current.style.transform = `scaleX(${progress})`
+      }
+
+      const nextIndex = slides.length
+        ? Math.min(slides.length - 1, Math.round(progress * (slides.length - 1)))
+        : 0
+      if (nextIndex !== indexRef.current) {
+        indexRef.current = nextIndex
+        setIndex(nextIndex)
+      }
     }
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
+
+    function schedule() {
+      if (!rafId) rafId = window.requestAnimationFrame(apply)
+    }
+
+    apply()
+    window.addEventListener('scroll', schedule, { passive: true })
+    window.addEventListener('resize', schedule)
+    window.addEventListener('load', schedule)
     return () => {
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
+      if (rafId) window.cancelAnimationFrame(rafId)
+      window.removeEventListener('scroll', schedule)
+      window.removeEventListener('resize', schedule)
+      window.removeEventListener('load', schedule)
     }
   }, [])
 
-  const index = slides.length
-    ? Math.min(slides.length - 1, Math.round(progress * (slides.length - 1)))
-    : 0
   const active = slides[index] || null
-  const rotation = -progress * step * Math.max(slides.length - 1, 0)
 
   function goTo(slideIndex) {
     const el = sectionRef.current
     if (!el || slides.length < 2) return
+    const top = el.getBoundingClientRect().top + window.scrollY
     const range = el.offsetHeight - window.innerHeight
     window.scrollTo({
-      top: el.offsetTop + range * (slideIndex / (slides.length - 1)),
+      top: top + range * (slideIndex / (slides.length - 1)),
       behavior: 'smooth',
     })
   }
@@ -77,23 +112,20 @@ export default function ScrollCarousel() {
               <div className="carousel-orbit-ring carousel-orbit-ring-outer" aria-hidden="true" />
               <div className="carousel-orbit-ring carousel-orbit-ring-inner" aria-hidden="true" />
               <span className="carousel-stage-core" aria-hidden="true">TF</span>
-              {slides.map((product, i) => {
-                const angle = OFFSET + i * step + rotation
-                return (
-                  <div
-                    key={product.id}
-                    className={`orbit-item${i === index ? ' is-active' : ''}`}
-                    style={{ transform: `rotate(${angle}deg) translateY(calc(-1 * var(--orbit-radius))) rotate(${-angle}deg)` }}
-                  >
-                    <div className="orbit-bottle">
-                      {product.image
-                        ? <img src={product.image} alt="" />
-                        : <BottleArt product={product} />}
-                    </div>
-                    <span className="orbit-label">{product.name}</span>
+              {slides.map((product, i) => (
+                <div
+                  key={product.id}
+                  ref={(node) => { itemRefs.current[i] = node }}
+                  className={`orbit-item${i === index ? ' is-active' : ''}`}
+                >
+                  <div className="orbit-bottle">
+                    {product.image
+                      ? <img src={product.image} alt="" width="220" height="293" decoding="async" draggable="false" />
+                      : <BottleArt product={product} />}
                   </div>
-                )
-              })}
+                  <span className="orbit-label">{product.name}</span>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -110,10 +142,12 @@ export default function ScrollCarousel() {
             ))}
           </div>
           <div className="carousel-progress-line" aria-hidden="true">
-            <span style={{ width: `${progress * 100}%` }} />
+            <span ref={lineRef} />
           </div>
         </div>
       </div>
     </section>
   )
 }
+
+export default memo(ScrollCarousel)

@@ -1,16 +1,21 @@
+import { memo } from 'react'
 import { formatMoney } from '../utils/format'
-import { useCart } from '../context/CartContext'
+import { useCartActions } from '../context/CartContext'
 import BottleArt from './BottleArt'
 
-export default function ProductCard({ product, onOpen, index }) {
-  const { add } = useCart()
+function ProductCard({ product, onOpen, index }) {
+  const { add } = useCartActions()
   const available = product.inStock !== false
+  const animateIn = index < 6
 
   return (
-    <article className="product-card" style={{ animationDelay: `${index * 70}ms` }}>
+    <article
+      className={`product-card${animateIn ? ' card-enter' : ''}`}
+      style={animateIn ? { animationDelay: `${index * 20}ms` } : undefined}
+    >
       <button type="button" className="product-media" onClick={() => onOpen(product)} aria-label={`Ver detalle de ${product.name}`}>
         {product.image
-          ? <img src={product.image} alt={product.name} loading="lazy" />
+          ? <img src={product.image} alt={product.name} loading="lazy" decoding="async" width="750" height="1000" />
           : <BottleArt product={product} />}
         {product.badge && <span className="product-badge">{product.badge}</span>}
       </button>
@@ -30,3 +35,5 @@ export default function ProductCard({ product, onOpen, index }) {
     </article>
   )
 }
+
+export default memo(ProductCard)

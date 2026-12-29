@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { CartProvider, useCart } from './context/CartContext'
+import { CartProvider, useCartState } from './context/CartContext'
 import { products } from './data/products'
 import LogoIntro from './components/LogoIntro'
 import Navbar from './components/Navbar'
@@ -11,9 +11,12 @@ import Footer from './components/Footer'
 import WhatsAppFloat from './components/WhatsAppFloat'
 import CartDrawer from './components/CartDrawer'
 
-function Site() {
-  const { toast } = useCart()
+function Toast() {
+  const { toast } = useCartState()
+  return <div className={`toast${toast ? ' show' : ''}`} role="status" aria-live="polite">{toast}</div>
+}
 
+function Site() {
   useEffect(() => {
     const elements = document.querySelectorAll('[data-reveal]')
     if (!('IntersectionObserver' in window)) {
@@ -52,7 +55,7 @@ function Site() {
       <Footer />
       <WhatsAppFloat />
       <CartDrawer />
-      <div className={`toast${toast ? ' show' : ''}`} role="status" aria-live="polite">{toast}</div>
+      <Toast />
     </>
   )
 }

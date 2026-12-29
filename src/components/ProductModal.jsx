@@ -1,10 +1,10 @@
 import { useEffect } from 'react'
 import { formatMoney } from '../utils/format'
-import { useCart } from '../context/CartContext'
+import { useCartActions } from '../context/CartContext'
 import BottleArt from './BottleArt'
 
 export default function ProductModal({ product, onClose }) {
-  const { add, openDrawer } = useCart()
+  const { add, openDrawer } = useCartActions()
 
   useEffect(() => {
     if (!product) return undefined
